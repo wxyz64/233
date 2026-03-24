@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Course Data XML File for SkillHub -->
+<!-- This file stores course information validated against courses.xsd -->
+<courses>
+    <course>
+        <title>Web Development Basics</title>
+        <instructor>John Smith</instructor>
+        <price>49.99</price>
+        <rating>4.8</rating>
+    </course>
+
+    <course>
+        <title>UI/UX Design Masterclass</title>
+        <instructor>Sarah Johnson</instructor>
+        <price>59.99</price>
+        <rating>4.7</rating>
+    </course>
+
+    <course>
+        <title>Python for Data Science</title>
+        <instructor>Mike Chen</instructor>
+        <price>69.99</price>
+        <rating>4.9</rating>
+    </course>
+
+    <course>
+        <title>Mobile App Development</title>
+        <instructor>Emma Davis</instructor>
+        <price>79.99</price>
+        <rating>4.8</rating>
+    </course>
+
+    <course>
+        <title>Advanced JavaScript</title>
+        <instructor>Robert Wilson</instructor>
+        <price>64.99</price>
+        <rating>4.6</rating>
+    </course>
+
+    <course>
+        <title>Database Management with SQL</title>
+        <instructor>Lisa Anderson</instructor>
+        <price>54.99</price>
+        <rating>4.7</rating>
+    </course>
+</courses>

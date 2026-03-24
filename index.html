@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillHub - Online Course Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">SkillHub</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#course-details" class="nav-link">Course Details</a></li>
+                <li><a href="#auth" class="nav-link">Register/Login</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-content">
+            <h1 class="main-title">Welcome to SkillHub</h1>
+            <p class="intro-text">Learn new skills from industry experts and advance your career</p>
+            <button class="cta-button">Explore Courses</button>
+        </div>
+        <div class="banner-image">
+            <div class="banner-placeholder">📚 Online Learning Platform</div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses-section">
+        <div class="section-container">
+            <h2 class="section-title">Featured Courses</h2>
+            <div class="courses-grid" id="coursesGrid">
+                <!-- Course cards will be populated here -->
+                <div class="course-card">
+                    <div class="card-image">💻</div>
+                    <div class="card-content">
+                        <h3 class="course-title">Web Development Basics</h3>
+                        <p class="instructor">Instructor: John Smith</p>
+                        <p class="price">$49.99</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.8/5)</div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="card-image">🎨</div>
+                    <div class="card-content">
+                        <h3 class="course-title">UI/UX Design Masterclass</h3>
+                        <p class="instructor">Instructor: Sarah Johnson</p>
+                        <p class="price">$59.99</p>
+                        <div class="rating">⭐⭐⭐⭐ (4.7/5)</div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="card-image">🐍</div>
+                    <div class="card-content">
+                        <h3 class="course-title">Python for Data Science</h3>
+                        <p class="instructor">Instructor: Mike Chen</p>
+                        <p class="price">$69.99</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.9/5)</div>
+                    </div>
+                </div>
+
+                <div class="course-card">
+                    <div class="card-image">📱</div>
+                    <div class="card-content">
+                        <h3 class="course-title">Mobile App Development</h3>
+                        <p class="instructor">Instructor: Emma Davis</p>
+                        <p class="price">$79.99</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (4.8/5)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Details Section -->
+    <section id="course-details" class="course-details-section">
+        <div class="section-container">
+            <h2 class="section-title">Course Details</h2>
+            <div class="details-content">
+                <div class="details-main">
+                    <h3 class="course-name">Web Development Basics</h3>
+                    
+                    <div class="details-card">
+                        <h4>Description</h4>
+                        <p>Master the fundamentals of web development including HTML5, CSS3, and JavaScript. Learn best practices for building responsive and interactive websites from scratch.</p>
+                    </div>
+
+                    <div class="details-card">
+                        <h4>Instructor Details</h4>
+                        <p><strong>John Smith</strong> - Senior Web Developer with 10+ years of experience. He has trained over 5000 students worldwide and specializes in modern web development practices.</p>
+                    </div>
+
+                    <div class="details-card">
+                        <h4>Curriculum</h4>
+                        <ul class="curriculum-list">
+                            <li>Module 1: HTML5 Fundamentals</li>
+                            <li>Module 2: CSS3 Styling & Layouts</li>
+                            <li>Module 3: JavaScript Essentials</li>
+                            <li>Module 4: Responsive Design</li>
+                            <li>Module 5: Real-world Projects</li>
+                        </ul>
+                    </div>
+
+                    <div class="details-card">
+                        <h4>Duration & Level</h4>
+                        <p><strong>Duration:</strong> 8 weeks</p>
+                        <p><strong>Level:</strong> Beginner to Intermediate</p>
+                    </div>
+
+                    <button class="enroll-button">Enroll Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Register/Login Section -->
+    <section id="auth" class="auth-section">
+        <div class="section-container">
+            <h2 class="section-title">Register / Login</h2>
+            <div class="auth-container">
+                <!-- Registration Form -->
+                <div class="form-wrapper">
+                    <h3>Create Account</h3>
+                    <form id="registrationForm" class="form">
+                        <div class="form-group">
+                            <label for="regName">Full Name</label>
+                            <input type="text" id="regName" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="regEmail">Email</label>
+                            <input type="email" id="regEmail" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="regPassword">Password</label>
+                            <input type="password" id="regPassword" name="password" placeholder="Create a password" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="regConfirmPassword">Confirm Password</label>
+                            <input type="password" id="regConfirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                        </div>
+
+                        <button type="submit" class="form-button">Register</button>
+                    </form>
+                </div>
+
+                <!-- Login Form -->
+                <div class="form-wrapper">
+                    <h3>Sign In</h3>
+                    <form id="loginForm" class="form">
+                        <div class="form-group">
+                            <label for="loginEmail">Email</label>
+                            <input type="email" id="loginEmail" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required>
+                        </div>
+
+                        <button type="submit" class="form-button">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-wrapper">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h4>📍 Address</h4>
+                        <p>123 Learning Street<br>Tech Valley, CA 94000<br>United States</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>✉️ Email</h4>
+                        <p><a href="mailto:info@skillhub.com">info@skillhub.com</a></p>
+                        <p><a href="mailto:support@skillhub.com">support@skillhub.com</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>📞 Phone</h4>
+                        <p><a href="tel:+1-800-123-4567">+1 (800) 123-4567</a></p>
+                        <p><a href="tel:+1-800-123-4568">+1 (800) 123-4568</a></p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="form">
+                        <div class="form-group">
+                            <label for="contactName">Name</label>
+                            <input type="text" id="contactName" name="name" placeholder="Your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="Your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" name="message" placeholder="Your message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="form-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 SkillHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

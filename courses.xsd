@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML Schema Definition (XSD) for validating courses.xml -->
+<!-- This schema defines the structure and data types for course elements -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+    <!-- Root element: courses -->
+    <xs:element name="courses">
+        <xs:complexType>
+            <xs:sequence>
+                <!-- Each courses element must contain one or more course elements -->
+                <xs:element name="course" type="courseType" minOccurs="1" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Course Type Definition -->
+    <xs:complexType name="courseType">
+        <xs:sequence>
+            <!-- Title: Required string element, 1 to 200 characters -->
+            <xs:element name="title" type="titleType"/>
+            
+            <!-- Instructor: Required string element, 1 to 100 characters -->
+            <xs:element name="instructor" type="instructorType"/>
+            
+            <!-- Price: Required decimal element, must be positive -->
+            <xs:element name="price" type="priceType"/>
+            
+            <!-- Rating: Required decimal element, must be between 1.0 and 5.0 -->
+            <xs:element name="rating" type="ratingType"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Title Type: String with length restrictions -->
+    <xs:simpleType name="titleType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="200"/>
+            <xs:whiteSpace value="preserve"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Instructor Type: String with length restrictions -->
+    <xs:simpleType name="instructorType">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="100"/>
+            <xs:whiteSpace value="preserve"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Price Type: Decimal with minimum value -->
+    <xs:simpleType name="priceType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0"/>
+            <xs:fractionDigits value="2"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Rating Type: Decimal between 1.0 and 5.0 -->
+    <xs:simpleType name="ratingType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="1.0"/>
+            <xs:maxInclusive value="5.0"/>
+            <xs:fractionDigits value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>
